@@ -1,1 +1,19 @@
+{
+        "response": [
+                {
+                        "maintainer": "AkariYO!!",
+                        "oem": "POCO",
+                        "device": "duchamp",
+                        "filename": "MistOS-4.5-Velour-16.0-MINI-20260326-0144-duchamp-UNOFFICIAL.zip",
+                        "download": "https://sourceforge.net/projects/patatateam/files/MistOS/Duchamp/MistOS-4.5-Velour-16.0-MINI-20260326-0144-duchamp-UNOFFICIAL.zip/download",
+                        "timestamp": 1774489400,
+                        "md5": "23c08169e2ff15dfcbad6c3a8fefdeba",
+                        "sha256": "359d04ea55397967ff1da0a4171d798a0962ff1a565cb1d4d65abb9d51561da0",
+                        "size": 3008184309,
+                        "version": "4.5-Velour",
+                        "buildtype": "MINI",
+                }
+        ]
+}
+
 
