@@ -4,14 +4,14 @@
                         "maintainer": "AkariYO!!",
                         "oem": "POCO",
                         "device": "duchamp",
-                        "filename": "MistOS-4.5-Velour-16.0-MINI-20260326-0144-duchamp-UNOFFICIAL.zip",
-                        "download": "https://sourceforge.net/projects/patatateam/files/MistOS/Duchamp/MistOS-4.5-Velour-16.0-MINI-20260326-0144-duchamp-UNOFFICIAL.zip/download",
-                        "timestamp": 1774489400,
-                        "md5": "23c08169e2ff15dfcbad6c3a8fefdeba",
-                        "sha256": "359d04ea55397967ff1da0a4171d798a0962ff1a565cb1d4d65abb9d51561da0",
-                        "size": 3008184309,
-                        "version": "4.5-Velour",
-                        "buildtype": "MINI",
+                        "filename": "MistOS-4.6.1-Lucent-HotFix-16.0-GAPPS-20260425-2318-duchamp-UNOFFICIAL.zip",
+                        "download": "https://sourceforge.net/projects/patatateam/files/MistOS/Duchamp/MistOS-4.6.1-Lucent-HotFix-16.0-GAPPS-20260425-2318-duchamp-UNOFFICIAL.zip/download",
+                        "timestamp": 1777158990,
+                        "md5": "c5372185cf824d63928d4a4837034c4b",
+                        "sha256": "91f68bae789d9c5a37261e685d8f32d6eb625a13e3144ec19f226c59b026040a",
+                        "size": 3476692120,
+                        "version": "4.6.1-Lucent-HotFix",
+                        "buildtype": "GAPPS",
                 }
         ]
 }
